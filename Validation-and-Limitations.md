@@ -4,7 +4,6 @@
 
 - Six workflow/UI tests passed, covering synthetic projection/indexing, pause/resume, blank patterns, partial output, mapping validation, settings rejection, run locks and initial app rendering.
 - The existing unittest suite passed 29 tests, including one skipped CUDA test because NVIDIA hardware was unavailable.
-- A separate CPU Ni demo reconstructed the bundled Ni 20 kV SHT master, generated four known dictionary orientations, indexed them through the project-native H5 reader, and recovered all four quaternions within 1e-5 agreement.
 - Completed-results UI rendered with quality metrics and a pattern preview.
 - ANG and orix H5 outputs were reopened by orix; invalid and unprocessed points remained unindexed.
 

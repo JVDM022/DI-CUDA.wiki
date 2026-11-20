@@ -13,15 +13,3 @@
 Use identical input files, settings and the same run folder. SHA256 hashes reject changed inputs. Device may change between resumes; other setting changes require a new folder. Hashing reads complete files and may take time.
 
 If the process crashed, confirm it has stopped before manually deleting a stale `.workflow.lock`. Retain `state.json`, `dictionary.npy` and `checkpoint.h5`. Do not edit intermediate data. Resume handles process interruption; it is not protection against disk corruption.
-
-## Ni demo
-
-After installing the optional SHT decoder, run:
-
-```bash
-python app/create_demo.py /tmp/my-ni-demo
-```
-
-Use `scan.up1`, `scan.ang` and `Ni-demo-master.h5` from that folder. Set sampling 30°, binning 1, sigma 0, limit 0, and choose a new result subfolder. On Windows choose a suitable new local destination instead of `/tmp/my-ni-demo`.
-
-The demo contains four synthetic patterns from the bundled Ni 20 kV SHT master and saved ground-truth quaternions. It is a pipeline consistency example, not acquired experimental data.
